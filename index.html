@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Higuchi Yuko Art</title>
+<link href='http://fonts.googleapis.com/css?family=Josefin+Slab' rel='stylesheet' type='text/css'>
+
+<link rel="stylesheet" href="css/style-pc.css">
+
+<link rel="stylesheet" href="css/style-tb.css" media="only screen and (min-width:640px) and (max-width:979px)">
+<link rel="stylesheet" href="css/style-sp.css" media="only screen and (max-width:639px)">
+
+<link rel="stylesheet" href="css/parallax.css">
+
+<script type='text/javascript' src='http://code.jquery.com/jquery-1.10.1.min.js'></script>
+<script type="text/javascript">
+function slideSwitch() {
+	var $active = $('#slideshow IMG.active');
+	if ( $active.length == 0 ) $active = $('#slideshow IMG:last');
+	var $next =  $active.next().length ? $active.next()
+	: $('#slideshow IMG:first');
+	$active.addClass('last-active');
+	$next.css({opacity: 0.0})
+	.addClass('active')
+	.animate({opacity: 1.0}, 1000, function() {
+	$active.removeClass('active last-active');
+	});
+}
+
+$(function() {
+	setInterval( "slideSwitch()", 2000);
+});
+</script>
+</head>
+
+
+<body>
+<div id="wrapper">
+
+
+<header>
+	<div id="title">
+		<h1><a href="index.html"><img src="img/logoa.png" alt="川劇の変面" /></a></h1>
+		<p>Higuchi Yuko Art</p>
+	</div>
+</header>
+
+
+<div id="mainImg">
+	<div id="slideshow">
+		<img src="img/img33.jpg" alt="Slideshow Image 1" class="active" />
+		<img src="img/img88.jpg" alt="Slideshow Image 2" />
+		<img src="img/img66.jpg" alt="Slideshow Image 3" />
+		<img src="img/img99.jpg" alt="Slideshow Image 4" />
+	</div>
+</div>
+
+
+<article>
+
+<section id="sec01">
+	<div class="textArea">
+		<h1>夢の森</h1>
+		<p>猫や動物たちがひそやかに棲む、不思議な世界へようこそ。</p>
+	</div>
+</section>
+
+<section id="sec02">
+	<div class="textArea">
+		<h1>物語の断片</h1>
+		<p>一枚の絵のなかに、寓話のような物語が流れています。</p>
+	</div>
+</section>
+
+<section id="sec03">
+	<div class="textArea">
+		<h1>細密と幻想</h1>
+		<p>緻密な描線と豊かな想像力が織りなす幻想絵画。</p>
+	</div>
+</section>
+
+<section id="sec04">
+	<div class="textArea">
+		<h1>ユーモアと毒</h1>
+		<p>愛らしさの奥に潜むブラックユーモアが、見る人を惹きつけます。</p>
+	</div>
+</section>
+
+<section id="theEnd">
+	<div class="textArea" id="textAreaTheEnd">
+		<h1>ヒグチユウコの世界</h1>
+		<p>© 2025 Higuchi Yuko Art — スクロールでひろがる幻想の旅</p>
+	</div>
+</section>
+
+</article>
+
+
+<footer>
+	<small>&copy; Higuchi Yuko</small>
+</footer>
+
+
+</div>
+</body>
+</html>

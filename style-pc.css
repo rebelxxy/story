@@ -1,0 +1,197 @@
+@charset "utf-8";
+
+
+/* =Reset default browser CSS.
+Based on work by Eric Meyer: http://meyerweb.com/eric/tools/css/reset/index.html
+-------------------------------------------------------------- */
+html, body, div, span, applet, object, iframe, h1, h2, h3, h4, h5, h6, p, blockquote, pre, a, abbr, acronym, address, big, cite, code, del, dfn, em, font, ins, kbd, q, s, samp, small, strike, strong, sub, sup, tt, var, dl, dt, dd, ol, ul, li, fieldset, form, label, legend, table, caption, tbody, tfoot, thead, tr, th, td {border: 0;font-family: inherit;font-size: 100%;font-style: inherit;font-weight: inherit;margin: 0;outline: 0;padding: 0;vertical-align: baseline;}
+:focus {outline: 0;}
+
+ol, ul {list-style: none;}
+table {border-collapse: separate;border-spacing: 0;}
+caption, th, td {font-weight: normal;text-align: left;}
+blockquote:before, blockquote:after,q:before, q:after {content: "";}
+blockquote, q {quotes: "" "";}
+a img{border: 0;}
+figure{margin:0}
+article, aside, details, figcaption, figure, footer, header, hgroup, menu, nav, section {display: block;}
+/* -------------------------------------------------------------- */
+
+
+/* BODY */
+body{
+	margin: 20px 10px;
+
+	background-color: #000000;
+
+	font-family: 'ヒラギノ角ゴ Pro W3', 'Hiragino Kaku Gothic Pro', '游ゴシック', 'メイリオ', Meiryo, 'ＭＳ Ｐゴシック', 'MS PGothic', sans-serif;
+	font-size: 12px;
+}
+
+#wrapper{
+	width: 960px;
+	margin: 0 auto;
+}
+
+p{
+	font-size: 18px;
+}
+
+
+/* HEADER */
+header{
+	margin-bottom: 120px;
+	color: #000000;
+	overflow: hidden;
+}
+
+header img{
+	width: 420px;
+	height: auto;
+}
+
+
+/* TITLE */
+#title{
+	width: 600px;
+	margin: 0 180px;
+	color: #040404;
+	text-align: center;
+	float: left;
+}
+
+#title h1{
+	margin: 0 auto;
+}
+
+
+/* MAIN IMAGE */
+#mainImg img{
+	float: left;
+	vertical-align: bottom;
+}
+
+#mainImg{
+	margin-bottom: 30px;
+	border-radius: 30px;
+	overflow: hidden;
+}
+
+
+/* SLIDE SHOW */
+#slideshow{
+	position: relative;
+	height: 350px;
+}
+
+#slideshow img{
+	width: 960px;
+	position: absolute;
+	top: 0;
+	left: 0;
+	z-index: 8;
+	opacity: 0.0;
+}
+
+#slideshow img.active{
+	z-index: 10;
+	opacity: 1.0;
+}
+
+#slideshow img.last-active{
+	z-index: 9;
+}
+
+
+/* SECTION */
+article{
+	overflow: hidden;
+}
+
+section#sec00{
+	height: 360px;
+}
+
+/* section img{ */
+/* } */
+
+/* section h2{ */
+/* } */
+
+section p{
+	font-size: 18px;
+}
+
+section a{
+	color: rgba(197, 231, 33, 0.8);
+	text-decoration: none;
+	display: block;
+	overflow: hidden;
+}
+
+section a:hover{
+	color: rgba(197, 231, 33, 1);
+	text-shadow: 0 0 16px rgba(197, 231, 33, 1);
+}
+
+
+/* FOOTER */
+footer{
+	margin-top: 120px;
+	padding: 10px 0px 20px;
+	color: #f6f1f1;
+	background: rgba(0, 0, 0, 0);
+	text-align: center;
+}
+
+small{
+	font-size: 12px;
+}
+
+
+/* SUBPAGE */
+#content{
+	width: 960px;
+	margin-bottom:25px;
+}
+
+#content p{
+	font-size:14px;
+	line-height:1.6em;
+	margin-right:430px;
+	text-align: justify;
+}
+
+#content h2{
+	font-size:20px;
+	color: #111110;
+}
+
+#content h3{
+	font-size:16px;
+	color: #030303;
+}
+
+#content h3 img{
+	height:20px;
+	width:20px;
+	margin:0 0 -3px 0;
+}
+
+#content td{
+	font-size:14px;
+	line-height:1.6em;
+	text-align: justify;
+}
+
+.alignleft{
+float:left;
+clear:left;
+margin:3px 20px 10px 0;
+}
+
+.alignright{
+float:right;
+clear:right;
+margin:3px 0 10px 20px;
+}

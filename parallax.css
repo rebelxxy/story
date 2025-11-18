@@ -1,0 +1,89 @@
+@charset "utf-8";
+
+
+article h2, article h1{
+	font-size: 3.6em;
+	line-height: 1em;
+	margin: 25px 0;
+}
+
+section{
+	width: 960px;
+	height: 960px;
+	margin: 0 auto;
+	padding: 0;
+
+	background-size: 960px;
+	background-position: 50%;
+	background-repeat: no-repeat;
+	background-attachment: fixed;
+	float: left;
+
+	position: relative;
+}
+
+#sec01{
+	background-image: url(../img/img11.jpg);
+}
+
+#sec02{
+	background-image: url(../img/img88.jpg);
+}
+
+#sec03{
+	background-image: url(../img/img44.jpg);
+}
+
+#sec04{
+	background-image: url(../img/img99.jpg);
+}
+
+
+#theEnd{
+	background-image: url(../img/frame1.png);
+}
+
+
+
+
+/* TEXT */
+.textArea{
+	width: 940px;
+	height: 960px;
+	margin: 0 auto;
+	padding-left: 20px;
+
+	background-image: url(../img/kuang1.png);
+	background-size: 960px;
+	background-position: 50%;
+	background-repeat: no-repeat;
+
+	color: #b70202;
+	text-align: center;
+	position: relative;
+	top: 180px;
+}
+
+.textArea h1{
+	padding-top: 520px;
+	padding-bottom: 15px;
+	font-family: 'Josefin Slab', serif;
+	font-weight: bold;
+}
+
+.textArea p{
+	margin-top: -24px;
+	line-height: 1;
+	letter-spacing: 0.2em;
+}
+
+#textAreaTheEnd{
+}
+
+#textAreaTheEnd h1{
+}
+
+#textAreaTheEnd p{
+	font-size: 1.5em;
+	letter-spacing: 0em;
+}
